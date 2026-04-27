@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;700&family=M+PLUS+Rounded+1c:wght@500;800&display=swap');
+
+@theme {
+  --font-sans: "Inter", "Noto Sans KR", ui-sans-serif, system-ui;
+  --font-display: "M PLUS Rounded 1c", "Noto Sans KR", sans-serif;
+}
+
+body {
+  @apply bg-[#FCFAFA] text-[#333] font-sans antialiased;
+}
+
+h1, h2, h3 {
+  @apply font-sans font-extrabold tracking-tight;
+}
